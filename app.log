@@ -1,0 +1,412 @@
+2024-12-07 00:31:06,643 - WARNING -  * Debugger is active!
+2024-12-07 00:31:06,645 - INFO -  * Debugger PIN: 922-473-436
+2024-12-07 00:31:14,758 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-07 00:31:14,759 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-07 00:31:14,759 - INFO -  * Restarting with stat
+2024-12-07 00:31:15,002 - WARNING -  * Debugger is active!
+2024-12-07 00:31:15,003 - INFO -  * Debugger PIN: 922-473-436
+2024-12-07 00:31:40,379 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-07 00:31:40,386 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-07 00:31:40,387 - INFO -  * Restarting with stat
+2024-12-07 00:31:40,625 - WARNING -  * Debugger is active!
+2024-12-07 00:31:40,627 - INFO -  * Debugger PIN: 922-473-436
+2024-12-07 00:33:50,488 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-07 00:33:50,488 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-07 00:33:50,489 - INFO -  * Restarting with stat
+2024-12-07 00:33:50,725 - WARNING -  * Debugger is active!
+2024-12-07 00:33:50,727 - INFO -  * Debugger PIN: 922-473-436
+2024-12-10 18:29:29,462 - WARNING -  * Debugger is active!
+2024-12-10 18:29:29,464 - INFO -  * Debugger PIN: 922-473-436
+2024-12-10 18:29:34,842 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-10 18:29:34,843 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-10 18:29:34,843 - INFO -  * Restarting with stat
+2024-12-10 18:29:35,105 - WARNING -  * Debugger is active!
+2024-12-10 18:29:35,107 - INFO -  * Debugger PIN: 922-473-436
+2024-12-10 18:32:57,664 - INFO - Base de datos inicializada correctamente.
+2024-12-10 18:32:57,682 - WARNING -  * Debugger is active!
+2024-12-10 18:32:57,683 - INFO -  * Debugger PIN: 922-473-436
+2024-12-10 18:33:06,411 - INFO - Base de datos inicializada correctamente.
+2024-12-10 18:33:06,434 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-10 18:33:06,434 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-10 18:33:06,435 - INFO -  * Restarting with stat
+2024-12-10 18:33:06,678 - INFO - Base de datos inicializada correctamente.
+2024-12-10 18:33:06,695 - WARNING -  * Debugger is active!
+2024-12-10 18:33:06,697 - INFO -  * Debugger PIN: 922-473-436
+2024-12-10 18:33:37,425 - INFO - 127.0.0.1 - - [10/Dec/2024 18:33:37] "GET / HTTP/1.1" 200 -
+2024-12-10 18:33:37,449 - INFO - 127.0.0.1 - - [10/Dec/2024 18:33:37] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 18:33:40,036 - INFO - 127.0.0.1 - - [10/Dec/2024 18:33:40] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 18:33:40,044 - INFO - 127.0.0.1 - - [10/Dec/2024 18:33:40] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 18:35:26,147 - INFO - 127.0.0.1 - - [10/Dec/2024 18:35:26] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2024-12-10 18:36:18,612 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:18] "GET / HTTP/1.1" 200 -
+2024-12-10 18:36:18,622 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:18] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 18:36:22,039 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:22] "[33mGET /administrador/dashboard.html HTTP/1.1[0m" 404 -
+2024-12-10 18:36:40,440 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:40] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 18:36:40,447 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:40] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 18:36:47,501 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:47] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-10 18:36:47,509 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:47] "GET /administrador/dashboard HTTP/1.1" 200 -
+2024-12-10 18:36:47,520 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:47] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 18:36:50,858 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:50] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-10 18:36:50,867 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:50] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 18:36:55,438 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:55] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-10 18:36:55,441 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:55] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 18:36:55,449 - INFO - 127.0.0.1 - - [10/Dec/2024 18:36:55] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 18:37:05,101 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-10 18:37:05,101 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:05] "[31m[1mGET /administrador/clientes HTTP/1.1[0m" 401 -
+2024-12-10 18:37:06,102 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-10 18:37:06,102 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:06] "[31m[1mGET /administrador/clientes HTTP/1.1[0m" 401 -
+2024-12-10 18:37:20,987 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:20] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-10 18:37:20,996 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:20] "GET /cliente/dashboard HTTP/1.1" 200 -
+2024-12-10 18:37:21,006 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:21] "[36mGET /static/estilos_index.css HTTP/1.1[0m" 304 -
+2024-12-10 18:37:21,009 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:21] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 18:37:24,693 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 18:37:24,693 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:24] "[31m[1mGET /administrador/clientes HTTP/1.1[0m" 403 -
+2024-12-10 18:37:26,657 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 18:37:26,658 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:26] "[31m[1mGET /administrador/clientes HTTP/1.1[0m" 403 -
+2024-12-10 18:37:57,200 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:57] "[36mGET /static/estilos_index.css HTTP/1.1[0m" 304 -
+2024-12-10 18:37:59,854 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:59] "GET /cliente/transferencias HTTP/1.1" 200 -
+2024-12-10 18:37:59,867 - INFO - 127.0.0.1 - - [10/Dec/2024 18:37:59] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 18:38:10,765 - INFO - 127.0.0.1 - - [10/Dec/2024 18:38:10] "GET /cliente/transferencias?generate_token=1 HTTP/1.1" 200 -
+2024-12-10 18:38:10,779 - INFO - 127.0.0.1 - - [10/Dec/2024 18:38:10] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 18:39:24,873 - INFO - 127.0.0.1 - - [10/Dec/2024 18:39:24] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-10 18:39:24,875 - INFO - 127.0.0.1 - - [10/Dec/2024 18:39:24] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 18:39:24,891 - INFO - 127.0.0.1 - - [10/Dec/2024 18:39:24] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 18:40:24,754 - INFO -  * Detected change in 'c:\\Users\\lobom\\Desktop\\final_seguridad_seguro\\run.py', reloading
+2024-12-10 18:40:24,778 - INFO -  * Restarting with stat
+2024-12-10 18:40:25,032 - INFO - Base de datos inicializada correctamente.
+2024-12-10 18:40:25,049 - WARNING -  * Debugger is active!
+2024-12-10 18:40:25,051 - INFO -  * Debugger PIN: 922-473-436
+2024-12-10 18:40:32,017 - INFO - Base de datos inicializada correctamente.
+2024-12-10 18:40:32,040 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-10 18:40:32,040 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-10 18:40:32,041 - INFO -  * Restarting with stat
+2024-12-10 18:40:32,279 - INFO - Base de datos inicializada correctamente.
+2024-12-10 18:40:32,297 - WARNING -  * Debugger is active!
+2024-12-10 18:40:32,299 - INFO -  * Debugger PIN: 922-473-436
+2024-12-10 18:40:45,544 - INFO - 127.0.0.1 - - [10/Dec/2024 18:40:45] "GET / HTTP/1.1" 200 -
+2024-12-10 18:40:45,568 - INFO - 127.0.0.1 - - [10/Dec/2024 18:40:45] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:24:07,134 - INFO - Base de datos inicializada correctamente.
+2024-12-10 19:24:07,158 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-10 19:24:07,158 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-10 19:24:07,159 - INFO -  * Restarting with stat
+2024-12-10 19:24:07,410 - INFO - Base de datos inicializada correctamente.
+2024-12-10 19:24:07,428 - WARNING -  * Debugger is active!
+2024-12-10 19:24:07,430 - INFO -  * Debugger PIN: 922-473-436
+2024-12-10 19:24:19,470 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:19] "GET / HTTP/1.1" 200 -
+2024-12-10 19:24:19,516 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:19] "GET /static/estilos.css HTTP/1.1" 200 -
+2024-12-10 19:24:29,648 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-10 19:24:29,649 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:29] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 401 -
+2024-12-10 19:24:34,728 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:34] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 19:24:34,736 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:34] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:24:51,491 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:51] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-10 19:24:51,513 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:51] "GET /cliente/dashboard HTTP/1.1" 200 -
+2024-12-10 19:24:51,525 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:51] "GET /static/estilos_index.css HTTP/1.1" 200 -
+2024-12-10 19:24:51,525 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:51] "GET /static/lobo.png HTTP/1.1" 200 -
+2024-12-10 19:24:56,476 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 19:24:56,476 - INFO - 127.0.0.1 - - [10/Dec/2024 19:24:56] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 403 -
+2024-12-10 19:25:10,215 - INFO - 127.0.0.1 - - [10/Dec/2024 19:25:10] "[33mGET /administrador/empleado HTTP/1.1[0m" 404 -
+2024-12-10 19:25:39,831 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 19:25:39,831 - INFO - 127.0.0.1 - - [10/Dec/2024 19:25:39] "[31m[1mGET /administrador/empleados HTTP/1.1[0m" 403 -
+2024-12-10 19:26:03,412 - INFO - 127.0.0.1 - - [10/Dec/2024 19:26:03] "[33mGET /administrador/editar_rol_permisos HTTP/1.1[0m" 404 -
+2024-12-10 19:26:43,264 - INFO - 127.0.0.1 - - [10/Dec/2024 19:26:43] "[33mGET /administrador/editar_empleado HTTP/1.1[0m" 404 -
+2024-12-10 19:26:53,371 - INFO - 127.0.0.1 - - [10/Dec/2024 19:26:53] "[33mGET /administrador/editar_empleado.html HTTP/1.1[0m" 404 -
+2024-12-10 19:27:22,558 - INFO - 127.0.0.1 - - [10/Dec/2024 19:27:22] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-10 19:27:22,561 - INFO - 127.0.0.1 - - [10/Dec/2024 19:27:22] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 19:27:22,569 - INFO - 127.0.0.1 - - [10/Dec/2024 19:27:22] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:27:57,032 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-10 19:27:57,032 - INFO - 127.0.0.1 - - [10/Dec/2024 19:27:57] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 401 -
+2024-12-10 19:28:01,885 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:01] "GET / HTTP/1.1" 200 -
+2024-12-10 19:28:01,895 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:01] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:28:04,227 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:04] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 19:28:04,236 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:04] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:28:12,287 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:12] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-10 19:28:12,294 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:12] "GET /administrador/dashboard HTTP/1.1" 200 -
+2024-12-10 19:28:12,308 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:12] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 19:28:16,010 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:16] "GET /administrador/empleados HTTP/1.1" 200 -
+2024-12-10 19:28:16,022 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:16] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 19:28:18,712 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:18] "GET /administrador/empleados/4/editar_rol_permisos HTTP/1.1" 200 -
+2024-12-10 19:28:18,722 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:18] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 19:28:43,748 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:43] "GET / HTTP/1.1" 200 -
+2024-12-10 19:28:43,758 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:43] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:28:44,798 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:44] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 19:28:44,807 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:44] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:28:58,574 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-10 19:28:58,574 - INFO - 127.0.0.1 - - [10/Dec/2024 19:28:58] "[31m[1mGET /administrador/empleados/4/editar_rol_permisos HTTP/1.1[0m" 401 -
+2024-12-10 19:29:05,232 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:05] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-10 19:29:05,255 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:05] "GET /cliente/dashboard HTTP/1.1" 200 -
+2024-12-10 19:29:05,267 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:05] "[36mGET /static/estilos_index.css HTTP/1.1[0m" 304 -
+2024-12-10 19:29:05,268 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:05] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 19:29:10,815 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 19:29:10,815 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:10] "[31m[1mGET /administrador/empleados/4/editar_rol_permisos HTTP/1.1[0m" 403 -
+2024-12-10 19:29:18,463 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 19:29:18,463 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:18] "[31m[1mGET /administrador/clientes HTTP/1.1[0m" 403 -
+2024-12-10 19:29:21,938 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 19:29:21,938 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:21] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 403 -
+2024-12-10 19:29:38,679 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 19:29:38,679 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:38] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 403 -
+2024-12-10 19:29:48,449 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 19:29:48,449 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:48] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 403 -
+2024-12-10 19:29:50,402 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-10 19:29:50,402 - INFO - 127.0.0.1 - - [10/Dec/2024 19:29:50] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 403 -
+2024-12-10 19:30:06,290 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:06] "GET /cliente/datos_personales HTTP/1.1" 200 -
+2024-12-10 19:30:06,298 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:06] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:30:07,420 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:07] "GET /cliente/transferencias HTTP/1.1" 200 -
+2024-12-10 19:30:07,428 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:07] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:30:11,987 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:11] "GET /cliente/transferencias?generate_token=1 HTTP/1.1" 200 -
+2024-12-10 19:30:11,996 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:11] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 19:30:25,386 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-10 19:30:25,387 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:25] "[31m[1mGET /cliente/transferencias?generate_token=1 HTTP/1.1[0m" 401 -
+2024-12-10 19:30:35,896 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:35] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-10 19:30:35,899 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:35] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 19:30:35,908 - INFO - 127.0.0.1 - - [10/Dec/2024 19:30:35] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 20:21:57,674 - INFO - Base de datos inicializada correctamente.
+2024-12-10 20:21:57,717 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-10 20:21:57,717 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-10 20:21:57,718 - INFO -  * Restarting with stat
+2024-12-10 20:21:57,954 - INFO - Base de datos inicializada correctamente.
+2024-12-10 20:21:57,972 - WARNING -  * Debugger is active!
+2024-12-10 20:21:57,982 - INFO -  * Debugger PIN: 922-473-436
+2024-12-10 20:22:15,776 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:15] "GET / HTTP/1.1" 200 -
+2024-12-10 20:22:15,814 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:15] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 20:22:15,832 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2024-12-10 20:22:17,028 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:17] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 20:22:17,037 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:17] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 20:22:25,142 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:25] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-10 20:22:25,153 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:25] "GET /cliente/dashboard HTTP/1.1" 200 -
+2024-12-10 20:22:25,172 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:25] "[36mGET /static/estilos_index.css HTTP/1.1[0m" 304 -
+2024-12-10 20:22:25,174 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:25] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:22:33,485 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:33] "GET /cliente/datos_personales HTTP/1.1" 200 -
+2024-12-10 20:22:33,494 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:33] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 20:22:35,953 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:35] "GET /cliente/transferencias HTTP/1.1" 200 -
+2024-12-10 20:22:35,962 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:35] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 20:22:39,034 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:39] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-10 20:22:39,036 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:39] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 20:22:39,045 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:39] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 20:22:40,502 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:40] "GET /auth/register HTTP/1.1" 200 -
+2024-12-10 20:22:40,510 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:40] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 20:22:55,753 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:55] "[32mPOST /auth/register HTTP/1.1[0m" 302 -
+2024-12-10 20:22:55,755 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:55] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 20:22:55,766 - INFO - 127.0.0.1 - - [10/Dec/2024 20:22:55] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 20:23:32,317 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:32] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-10 20:23:32,363 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:32] "GET /administrador/dashboard HTTP/1.1" 200 -
+2024-12-10 20:23:32,373 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:32] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:36,159 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:36] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-10 20:23:36,206 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:36] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:38,240 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:38] "GET /administrador/clientes/1/editar HTTP/1.1" 200 -
+2024-12-10 20:23:38,248 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:38] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:39,810 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:39] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-10 20:23:39,818 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:39] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:41,105 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:41] "POST /administrador/editar_permisos/1 HTTP/1.1" 200 -
+2024-12-10 20:23:41,152 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:41] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:42,984 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:42] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-10 20:23:42,992 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:42] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:44,526 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:44] "GET /administrador/clientes/1/editar_cuenta HTTP/1.1" 200 -
+2024-12-10 20:23:44,534 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:44] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:46,178 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:46] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-10 20:23:46,187 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:46] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:51,238 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:51] "GET /administrador/empleados HTTP/1.1" 200 -
+2024-12-10 20:23:51,246 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:51] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:52,830 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:52] "GET /administrador/empleados/4/editar HTTP/1.1" 200 -
+2024-12-10 20:23:52,839 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:52] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:55,180 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:55] "GET /administrador/empleados HTTP/1.1" 200 -
+2024-12-10 20:23:55,188 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:55] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:23:56,936 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:56] "GET /administrador/empleados/4/editar_rol_permisos HTTP/1.1" 200 -
+2024-12-10 20:23:56,945 - INFO - 127.0.0.1 - - [10/Dec/2024 20:23:56] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:24:00,881 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:00] "GET /administrador/empleados HTTP/1.1" 200 -
+2024-12-10 20:24:00,890 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:00] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:24:04,603 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:04] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-10 20:24:04,612 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:04] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:24:05,223 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:05] "GET /administrador/dashboard HTTP/1.1" 200 -
+2024-12-10 20:24:05,231 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:05] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-10 20:24:10,673 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:10] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-10 20:24:10,676 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:10] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 20:24:10,685 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:10] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-10 20:24:23,926 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:23] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-10 20:24:23,953 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:23] "GET /empleado/dashboard HTTP/1.1" 200 -
+2024-12-10 20:24:23,964 - INFO - 127.0.0.1 - - [10/Dec/2024 20:24:23] "[33mGET /static/estilos_dashboard.css HTTP/1.1[0m" 404 -
+2024-12-10 20:25:00,834 - INFO - 127.0.0.1 - - [10/Dec/2024 20:25:00] "GET /empleado/clientes HTTP/1.1" 200 -
+2024-12-10 20:25:00,843 - INFO - 127.0.0.1 - - [10/Dec/2024 20:25:00] "[33mGET /static/estilos_dashboard.css HTTP/1.1[0m" 404 -
+2024-12-10 20:25:07,522 - INFO - 127.0.0.1 - - [10/Dec/2024 20:25:07] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-10 20:25:07,526 - INFO - 127.0.0.1 - - [10/Dec/2024 20:25:07] "GET /auth/login HTTP/1.1" 200 -
+2024-12-10 20:25:07,535 - INFO - 127.0.0.1 - - [10/Dec/2024 20:25:07] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:39:36,061 - INFO - Base de datos inicializada correctamente.
+2024-12-11 22:39:36,143 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-11 22:39:36,143 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-11 22:39:36,145 - INFO -  * Restarting with stat
+2024-12-11 22:39:36,395 - INFO - Base de datos inicializada correctamente.
+2024-12-11 22:39:36,412 - WARNING -  * Debugger is active!
+2024-12-11 22:39:36,420 - INFO -  * Debugger PIN: 922-473-436
+2024-12-11 22:39:45,313 - INFO - Base de datos inicializada correctamente.
+2024-12-11 22:39:45,336 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-11 22:39:45,336 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-11 22:39:45,337 - INFO -  * Restarting with stat
+2024-12-11 22:39:45,583 - INFO - Base de datos inicializada correctamente.
+2024-12-11 22:39:45,601 - WARNING -  * Debugger is active!
+2024-12-11 22:39:45,603 - INFO -  * Debugger PIN: 922-473-436
+2024-12-11 22:39:53,153 - INFO - 127.0.0.1 - - [11/Dec/2024 22:39:53] "GET / HTTP/1.1" 200 -
+2024-12-11 22:39:53,189 - INFO - 127.0.0.1 - - [11/Dec/2024 22:39:53] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:39:53,211 - INFO - 127.0.0.1 - - [11/Dec/2024 22:39:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2024-12-11 22:39:56,066 - INFO - 127.0.0.1 - - [11/Dec/2024 22:39:56] "GET /auth/login HTTP/1.1" 200 -
+2024-12-11 22:39:56,096 - INFO - 127.0.0.1 - - [11/Dec/2024 22:39:56] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:40:11,342 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:11] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-11 22:40:11,378 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:11] "GET /cliente/dashboard HTTP/1.1" 200 -
+2024-12-11 22:40:11,401 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:11] "[36mGET /static/estilos_index.css HTTP/1.1[0m" 304 -
+2024-12-11 22:40:11,401 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:11] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:40:22,259 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:22] "GET /cliente/datos_personales HTTP/1.1" 200 -
+2024-12-11 22:40:22,268 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:22] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:40:30,306 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:30] "[32mPOST /cliente/datos_personales HTTP/1.1[0m" 302 -
+2024-12-11 22:40:30,310 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:30] "GET /cliente/datos_personales HTTP/1.1" 200 -
+2024-12-11 22:40:30,317 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:30] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:40:46,014 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:46] "GET /cliente/dashboard HTTP/1.1" 200 -
+2024-12-11 22:40:46,023 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:46] "[36mGET /static/estilos_index.css HTTP/1.1[0m" 304 -
+2024-12-11 22:40:46,024 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:46] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:40:57,207 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:57] "GET /cliente/datos_personales HTTP/1.1" 200 -
+2024-12-11 22:40:57,215 - INFO - 127.0.0.1 - - [11/Dec/2024 22:40:57] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:41:06,152 - INFO - 127.0.0.1 - - [11/Dec/2024 22:41:06] "GET /cliente/transferencias HTTP/1.1" 200 -
+2024-12-11 22:41:06,160 - INFO - 127.0.0.1 - - [11/Dec/2024 22:41:06] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:41:11,221 - INFO - 127.0.0.1 - - [11/Dec/2024 22:41:11] "GET /cliente/transferencias?generate_token=1 HTTP/1.1" 200 -
+2024-12-11 22:41:11,230 - INFO - 127.0.0.1 - - [11/Dec/2024 22:41:11] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:41:37,223 - INFO - 127.0.0.1 - - [11/Dec/2024 22:41:37] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:41:46,533 - INFO - 127.0.0.1 - - [11/Dec/2024 22:41:46] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-11 22:41:46,535 - INFO - 127.0.0.1 - - [11/Dec/2024 22:41:46] "GET /auth/login HTTP/1.1" 200 -
+2024-12-11 22:41:46,549 - INFO - 127.0.0.1 - - [11/Dec/2024 22:41:46] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:42:12,797 - INFO - 127.0.0.1 - - [11/Dec/2024 22:42:12] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-11 22:42:12,851 - INFO - 127.0.0.1 - - [11/Dec/2024 22:42:12] "GET /empleado/dashboard HTTP/1.1" 200 -
+2024-12-11 22:42:12,866 - INFO - 127.0.0.1 - - [11/Dec/2024 22:42:12] "[33mGET /static/estilos_dashboard.css HTTP/1.1[0m" 404 -
+2024-12-11 22:42:54,156 - INFO - 127.0.0.1 - - [11/Dec/2024 22:42:54] "GET /empleado/clientes HTTP/1.1" 200 -
+2024-12-11 22:42:54,165 - INFO - 127.0.0.1 - - [11/Dec/2024 22:42:54] "[33mGET /static/estilos_dashboard.css HTTP/1.1[0m" 404 -
+2024-12-11 22:43:28,055 - INFO - 127.0.0.1 - - [11/Dec/2024 22:43:28] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-11 22:43:28,058 - INFO - 127.0.0.1 - - [11/Dec/2024 22:43:28] "GET /auth/login HTTP/1.1" 200 -
+2024-12-11 22:43:28,068 - INFO - 127.0.0.1 - - [11/Dec/2024 22:43:28] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-11 22:43:37,338 - INFO - 127.0.0.1 - - [11/Dec/2024 22:43:37] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2024-12-11 22:43:46,069 - INFO - 127.0.0.1 - - [11/Dec/2024 22:43:46] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2024-12-11 22:44:38,353 - INFO - 127.0.0.1 - - [11/Dec/2024 22:44:38] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-11 22:44:38,379 - INFO - 127.0.0.1 - - [11/Dec/2024 22:44:38] "GET /administrador/dashboard HTTP/1.1" 200 -
+2024-12-11 22:44:38,389 - INFO - 127.0.0.1 - - [11/Dec/2024 22:44:38] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:45:14,807 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:14] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-11 22:45:14,819 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:14] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:45:27,501 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:27] "GET /administrador/dashboard HTTP/1.1" 200 -
+2024-12-11 22:45:27,509 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:27] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:45:29,574 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:29] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-11 22:45:29,583 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:29] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:45:35,355 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:35] "GET /administrador/clientes/1/editar HTTP/1.1" 200 -
+2024-12-11 22:45:35,406 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:35] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:45:46,755 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:46] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-11 22:45:46,764 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:46] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:45:49,410 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:49] "POST /administrador/editar_permisos/1 HTTP/1.1" 200 -
+2024-12-11 22:45:49,419 - INFO - 127.0.0.1 - - [11/Dec/2024 22:45:49] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:08,299 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:08] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-11 22:46:08,305 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:08] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:14,241 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:14] "GET /administrador/clientes/1/editar_cuenta HTTP/1.1" 200 -
+2024-12-11 22:46:14,250 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:14] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:25,459 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:25] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-11 22:46:25,468 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:25] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:28,549 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:28] "GET /administrador/clientes/3/editar_cuenta HTTP/1.1" 200 -
+2024-12-11 22:46:28,557 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:28] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:30,192 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:30] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-11 22:46:30,200 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:30] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:31,499 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:31] "GET /administrador/clientes/2/editar_cuenta HTTP/1.1" 200 -
+2024-12-11 22:46:31,507 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:31] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:33,155 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:33] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-11 22:46:33,164 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:33] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:36,598 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:36] "GET /administrador/clientes/3/editar_cuenta HTTP/1.1" 200 -
+2024-12-11 22:46:36,606 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:36] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:43,813 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:43] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-11 22:46:43,822 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:43] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:46:46,431 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:46] "GET /administrador/empleados HTTP/1.1" 200 -
+2024-12-11 22:46:46,441 - INFO - 127.0.0.1 - - [11/Dec/2024 22:46:46] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:47:17,766 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:17] "GET /administrador/empleados/4/editar HTTP/1.1" 200 -
+2024-12-11 22:47:17,775 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:17] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:47:19,092 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:19] "[32mPOST /administrador/empleados/4/editar HTTP/1.1[0m" 302 -
+2024-12-11 22:47:19,096 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:19] "GET /administrador/empleados HTTP/1.1" 200 -
+2024-12-11 22:47:19,107 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:19] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:47:23,466 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:23] "GET /administrador/empleados/4/editar_rol_permisos HTTP/1.1" 200 -
+2024-12-11 22:47:23,475 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:23] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:47:35,725 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:35] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-11 22:47:35,734 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:35] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:47:36,373 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:36] "GET /administrador/empleados HTTP/1.1" 200 -
+2024-12-11 22:47:36,382 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:36] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:47:40,824 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:40] "GET /administrador/dashboard HTTP/1.1" 200 -
+2024-12-11 22:47:40,833 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:40] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-11 22:47:51,739 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-11 22:47:51,740 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:51] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 401 -
+2024-12-11 22:47:54,119 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-11 22:47:54,119 - INFO - 127.0.0.1 - - [11/Dec/2024 22:47:54] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 401 -
+2024-12-11 22:48:05,225 - INFO - 127.0.0.1 - - [11/Dec/2024 22:48:05] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-11 22:48:05,229 - INFO - 127.0.0.1 - - [11/Dec/2024 22:48:05] "GET /auth/login HTTP/1.1" 200 -
+2024-12-11 22:48:05,239 - INFO - 127.0.0.1 - - [11/Dec/2024 22:48:05] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:18:29,786 - INFO - Base de datos inicializada correctamente.
+2024-12-17 13:18:29,826 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-12-17 13:18:29,826 - INFO - [33mPress CTRL+C to quit[0m
+2024-12-17 13:18:29,827 - INFO -  * Restarting with stat
+2024-12-17 13:18:30,070 - INFO - Base de datos inicializada correctamente.
+2024-12-17 13:18:30,088 - WARNING -  * Debugger is active!
+2024-12-17 13:18:30,089 - INFO -  * Debugger PIN: 922-473-436
+2024-12-17 13:18:37,568 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:37] "GET / HTTP/1.1" 200 -
+2024-12-17 13:18:37,615 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:37] "GET /static/estilos.css HTTP/1.1" 200 -
+2024-12-17 13:18:37,632 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2024-12-17 13:18:39,464 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:39] "GET /auth/login HTTP/1.1" 200 -
+2024-12-17 13:18:39,472 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:39] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:18:46,605 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:46] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-17 13:18:46,634 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:46] "GET /cliente/dashboard HTTP/1.1" 200 -
+2024-12-17 13:18:46,656 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:46] "GET /static/lobo.png HTTP/1.1" 200 -
+2024-12-17 13:18:46,660 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:46] "[36mGET /static/estilos_index.css HTTP/1.1[0m" 304 -
+2024-12-17 13:18:49,833 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:49] "GET /cliente/datos_personales HTTP/1.1" 200 -
+2024-12-17 13:18:49,842 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:49] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:18:54,836 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:54] "GET /cliente/transferencias HTTP/1.1" 200 -
+2024-12-17 13:18:54,844 - INFO - 127.0.0.1 - - [17/Dec/2024 13:18:54] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:19:01,656 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:01] "GET /cliente/transferencias?generate_token=1 HTTP/1.1" 200 -
+2024-12-17 13:19:01,665 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:01] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:19:04,882 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:04] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:19:24,093 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:24] "GET /cliente/datos_personales HTTP/1.1" 200 -
+2024-12-17 13:19:24,108 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:24] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:19:25,996 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:25] "GET /cliente/dashboard HTTP/1.1" 200 -
+2024-12-17 13:19:26,013 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:26] "[36mGET /static/estilos_index.css HTTP/1.1[0m" 304 -
+2024-12-17 13:19:26,018 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:26] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-17 13:19:28,059 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:28] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-17 13:19:28,062 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:28] "GET /auth/login HTTP/1.1" 200 -
+2024-12-17 13:19:28,076 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:28] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:19:56,473 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:56] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-17 13:19:56,501 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:56] "GET /administrador/dashboard HTTP/1.1" 200 -
+2024-12-17 13:19:56,512 - INFO - 127.0.0.1 - - [17/Dec/2024 13:19:56] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-17 13:20:05,192 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:05] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-17 13:20:05,238 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:05] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-17 13:20:07,201 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:07] "GET /administrador/empleados HTTP/1.1" 200 -
+2024-12-17 13:20:07,210 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:07] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-17 13:20:18,370 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:18] "GET /administrador/clientes HTTP/1.1" 200 -
+2024-12-17 13:20:18,379 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:18] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-17 13:20:20,692 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:20] "GET /administrador/dashboard HTTP/1.1" 200 -
+2024-12-17 13:20:20,699 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:20] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-17 13:20:29,378 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:29] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-17 13:20:29,380 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:29] "GET /auth/login HTTP/1.1" 200 -
+2024-12-17 13:20:29,389 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:29] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:20:32,142 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-17 13:20:32,142 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:32] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 401 -
+2024-12-17 13:20:33,041 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-17 13:20:33,042 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:33] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 401 -
+2024-12-17 13:20:40,152 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-17 13:20:40,153 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:40] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 401 -
+2024-12-17 13:20:40,891 - WARNING - Intento de acceso sin token desde IP: 127.0.0.1
+2024-12-17 13:20:40,891 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:40] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 401 -
+2024-12-17 13:20:50,832 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:50] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+2024-12-17 13:20:50,864 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:50] "GET /cliente/dashboard HTTP/1.1" 200 -
+2024-12-17 13:20:50,874 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:50] "[36mGET /static/estilos_index.css HTTP/1.1[0m" 304 -
+2024-12-17 13:20:50,875 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:50] "[36mGET /static/lobo.png HTTP/1.1[0m" 304 -
+2024-12-17 13:20:53,452 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-17 13:20:53,452 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:53] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 403 -
+2024-12-17 13:20:56,309 - WARNING - Intento de acceso no autorizado. Usuario: 1 Rol: 3 desde IP: 127.0.0.1
+2024-12-17 13:20:56,309 - INFO - 127.0.0.1 - - [17/Dec/2024 13:20:56] "[31m[1mGET /administrador/dashboard HTTP/1.1[0m" 403 -
+2024-12-17 13:21:42,613 - INFO - 127.0.0.1 - - [17/Dec/2024 13:21:42] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+2024-12-17 13:21:42,615 - INFO - 127.0.0.1 - - [17/Dec/2024 13:21:42] "GET /auth/login HTTP/1.1" 200 -
+2024-12-17 13:21:42,623 - INFO - 127.0.0.1 - - [17/Dec/2024 13:21:42] "[36mGET /static/estilos.css HTTP/1.1[0m" 304 -
+2024-12-17 13:21:45,386 - INFO - 127.0.0.1 - - [17/Dec/2024 13:21:45] "[33mGET /auth/index HTTP/1.1[0m" 404 -
